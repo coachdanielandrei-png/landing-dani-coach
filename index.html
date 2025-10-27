@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dani Coach – Planuri personalizate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Navbar -->
+  <header class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+    <div class="text-xl font-bold">Dani Coach</div>
+    <a href="#evaluare" class="px-4 py-2 rounded-xl border">Completează evaluarea</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+        Planuri de antrenament & nutriție<br/>fără filmări, 100% personalizate
+      </h1>
+      <p class="mt-4 text-lg text-gray-600">
+        Fost sportiv de performanță (Liga 1 baschet). Îți dau claritate, rutină și rezultate.
+      </p>
+      <div class="mt-6 flex gap-3">
+        <a href="#evaluare" class="px-5 py-3 rounded-xl bg-black text-white">Completează evaluarea</a>
+        <a href="#beneficii" class="px-5 py-3 rounded-xl border">Vezi beneficii</a>
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-6">
+      <h3 class="text-xl font-semibold mb-3">Ce primești</h3>
+      <ul class="space-y-2 list-disc pl-5">
+        <li>Plan de antrenament pe 4 săptămâni (acasă sau sală)</li>
+        <li>Plan de nutriție adaptat (preferințe & alergii)</li>
+        <li>Update-uri săptămânale după feedback</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Beneficii -->
+  <section id="beneficii" class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl border">
+        <h4 class="font-bold text-lg mb-2">Personalizare reală</h4>
+        <p class="text-gray-600">Program în funcție de obiective, timp, echipament și istoric de accidentări.</p>
+      </div>
+      <div class="p-6 rounded-2xl border">
+        <h4 class="font-bold text-lg mb-2">Structură clară</h4>
+        <p class="text-gray-600">Săptămâni, zile, exerciții, seturi & repetări – totul explicat simplu.</p>
+      </div>
+      <div class="p-6 rounded-2xl border">
+        <h4 class="font-bold text-lg mb-2">Fără filmări</h4>
+        <p class="text-gray-600">Primești explicații și imagini standard; nu e nevoie să mă filmez.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Evaluare -->
+  <section id="evaluare" class="max-w-3xl mx-auto px-4 py-16">
+    <h3 class="text-2xl font-bold mb-4">Evaluare inițială (2 minute)</h3>
+    <form class="grid gap-4">
+      <div class="grid md:grid-cols-2 gap-4">
+        <input class="border rounded-xl p-3" placeholder="Nume" required>
+        <input class="border rounded-xl p-3" type="email" placeholder="Email" required>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4">
+        <input class="border rounded-xl p-3" type="number" placeholder="Vârstă">
+        <input class="border rounded-xl p-3" type="number" placeholder="Greutate (kg)">
+        <input class="border rounded-xl p-3" type="number" placeholder="Înălțime (cm)">
+      </div>
+      <select class="border rounded-xl p-3">
+        <option>Obiectiv: Slăbire</option>
+        <option>Obiectiv: Masă musculară</option>
+        <option>Obiectiv: Performanță / Rezistență</option>
+        <option>Obiectiv: Recuperare / Tonifiere</option>
+      </select>
+      <textarea class="border rounded-xl p-3" rows="4" placeholder="Accidentări / restricții / preferințe alimentare"></textarea>
+      <button class="px-5 py-3 rounded-xl bg-black text-white">Trimite</button>
+      <p class="text-sm text-gray-500">După trimitere, îți răspund în 24–48h cu planul personalizat.</p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-sm text-gray-500 py-8">
+    © <span id="year"></span> Dani Coach. Toate drepturile rezervate.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+ls
+
